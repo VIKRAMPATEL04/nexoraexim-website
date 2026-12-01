@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NexoraExim | Premium Indian Agro Commodities Exporter</title>
+<meta name="description" content="NexoraExim — Trusted Indian exporter of Cumin Seeds, Mustard Seeds, Mustard Oil, Castor Seeds, Castor Oil & Psyllium Husk (Isabgol). Direct farm sourcing, lab-tested, shipped globally.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+  <div class="container nav-wrap">
+    <a href="#home" class="logo">
+      <svg viewBox="0 0 48 48" class="logo-mark" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M24 8c-7 6-9 14-6 22 2 5 6 8 6 10 0-2 4-5 6-10 3-8 1-16-6-22z" fill="currentColor"/><path d="M6 26h36M10 16h28M10 34h28" stroke="currentColor" stroke-width="1.2" opacity=".45"/></svg>
+      <span>Nexora<b>Exim</b></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#home" data-i18n="nav_home">Home</a>
+      <a href="#about" data-i18n="nav_about">About</a>
+      <a href="#products" data-i18n="nav_products">Products</a>
+      <a href="#pamphlet">Brochure</a>
+      <a href="#gallery" data-i18n="nav_gallery">Gallery</a>
+      <a href="#why" data-i18n="nav_why">Why Us</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <div class="lang" id="lang">
+        <button type="button" class="lang-btn" id="langBtn" aria-label="Language">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
+          <span id="langCur">EN</span>
+        </button>
+        <div class="lang-menu" id="langMenu"></div>
+      </div>
+      <a href="#contact" class="btn btn-gold btn-sm hide-sm" data-i18n="cta_quote">Get a Quote</a>
+      <button type="button" class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-slides">
+    <div class="slide active" data-bg-img="images/mustard-field.jpg"></div>
+    <div class="slide" data-bg-img="images/cumin.jpg"></div>
+    <div class="slide" data-bg-img="images/ship.jpg"></div>
+    <div class="slide" data-bg-img="images/spice-market.jpg"></div>
+  </div>
+  <div class="hero-overlay"></div>
+
+  <div class="container hero-grid">
+    <div>
+      <span class="tag"><span class="tag-dot"></span><span data-i18n="hero_tag">Premium Agro Commodities from India</span></span>
+      <h1 data-i18n="hero_title">From Indian Farms to Global Markets</h1>
+      <p class="hero-sub" data-i18n="hero_sub"></p>
+      <div class="hero-btns">
+        <a href="#products" class="btn btn-gold" data-i18n="hero_btn1">Explore Products</a>
+        <a href="#pamphlet" class="btn btn-outline">Export Brochure</a>
+        <a href="#contact" class="btn btn-outline" data-i18n="hero_btn2">Request a Quote</a>
+      </div>
+    </div>
+
+    <!-- Floating Glass Trade Desk HUD -->
+    <aside class="hud-card" aria-label="Global Export Trade Desk">
+      <div class="hud-top">
+        <span class="hud-title">Global Export Trade Desk</span>
+        <span class="hud-live">Dispatch Ready</span>
+      </div>
+      <div class="hud-rows">
+        <div class="hud-row"><span>Origin Belt</span><strong>Gujarat &amp; Rajasthan, India</strong></div>
+        <div class="hud-row"><span>Trade Terms</span><strong>FOB / CIF / CFR Worldwide</strong></div>
+        <div class="hud-row"><span>Quality Assurance</span><strong>Sortex &amp; SGS Lab-Tested</strong></div>
+        <div class="hud-row"><span>Load Options</span><strong>20ft / 40ft FCL · Flexi-Tank</strong></div>
+      </div>
+      <div class="hud-pills" id="hudPills"></div>
+    </aside>
+  </div>
+
+  <div class="container stats">
+    <div class="stat"><strong>6</strong><span data-i18n="stat1">Export Products</span></div>
+    <div class="stat"><strong>100%</strong><span data-i18n="stat2">Lab-Tested Lots</span></div>
+    <div class="stat"><strong>24h</strong><span data-i18n="stat3">Reply Within</span></div>
+    <div class="stat"><strong>FOB / CIF</strong><span data-i18n="stat4">Global Shipping</span></div>
+  </div>
+</section>
+
+<!-- ===== MARQUEE ===== -->
+<div class="marquee"><div class="marquee-track" id="marquee"></div></div>
+
+<!-- ===== ABOUT ===== -->
+<section class="section" id="about">
+  <div class="container about">
+    <div class="about-img reveal">
+      <img data-src-img="images/castor-plant.jpg" alt="Castor plantation in India" loading="lazy">
+      <img data-src-img="images/mustard-oil.jpg" alt="Mustard oil and seeds" class="about-img2" loading="lazy">
+      <div class="badge-float"><strong>🇮🇳</strong><span>Direct Indian Origin<br>Gujarat · Rajasthan</span></div>
+    </div>
+    <div class="about-text reveal">
+      <span class="kicker" data-i18n="about_kicker">About Us</span>
+      <h2 data-i18n="about_title">A Reliable Indian Export Partner</h2>
+      <p data-i18n="about_p1"></p>
+      <p data-i18n="about_p2"></p>
+      <ul class="checks">
+        <li data-i18n="about_l1"></li>
+        <li data-i18n="about_l2"></li>
+        <li data-i18n="about_l3"></li>
+        <li data-i18n="about_l4"></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRODUCTS ===== -->
+<section class="section bg-sand" id="products">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker" data-i18n="prod_kicker">Our Products</span>
+      <h2 data-i18n="prod_title">Export-Grade Agro Commodities</h2>
+      <p data-i18n="prod_sub"></p>
+    </div>
+    <div class="prod-filters reveal" id="prodFilters">
+      <button type="button" class="filter-pill active" data-pcat="all">All Commodities (6)</button>
+      <button type="button" class="filter-pill" data-pcat="seeds">Spices &amp; Seeds</button>
+      <button type="button" class="filter-pill" data-pcat="oils">Refined &amp; Pressed Oils</button>
+      <button type="button" class="filter-pill" data-pcat="husk">Botanical Husk</button>
+    </div>
+    <div class="products" id="productGrid"></div>
+  </div>
+</section>
+
+<!-- ===== DIGITAL EXPORT PAMPHLET / BROCHURE ===== -->
+<section class="section" id="pamphlet">
+  <div class="container">
+    <div class="sec-head reveal no-print">
+      <span class="kicker">Digital Trade Pamphlet</span>
+      <h2>Export Product Catalogue &amp; Spec Sheet</h2>
+      <p>Executive one-page B2B brochure with HS codes, purity grades and export packaging — ready to print or save as PDF for buyers.</p>
+    </div>
+    <div class="pamphlet-wrap reveal">
+      <div class="pamphlet-head">
+        <div class="pamphlet-brand">
+          <svg viewBox="0 0 48 48" class="logo-mark" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M24 8c-7 6-9 14-6 22 2 5 6 8 6 10 0-2 4-5 6-10 3-8 1-16-6-22z" fill="currentColor"/></svg>
+          <div>
+            <h3>NexoraExim — Official Export Brochure</h3>
+            <p>Direct Farm-to-Port Indian Agro Commodities · Gujarat &amp; Rajasthan, India</p>
+          </div>
+        </div>
+        <button type="button" class="btn btn-gold btn-sm no-print" id="printBrochureBtn">Print / Save Pamphlet (PDF)</button>
+      </div>
+      <div class="pamphlet-body">
+        <div class="pamphlet-highlights">
+          <div class="ph-box"><small>Sourcing</small><strong>Direct Farm &amp; Mandi</strong></div>
+          <div class="ph-box"><small>Quality Control</small><strong>Sortex &amp; SGS Lab Tested</strong></div>
+          <div class="ph-box"><small>Incoterms</small><strong>FOB / CIF / CFR</strong></div>
+          <div class="ph-box"><small>Packaging</small><strong>PP, Jute, Drums &amp; Flexi-Tank</strong></div>
+        </div>
+        <div class="table-scroll">
+          <table class="brochure-table">
+            <thead>
+              <tr>
+                <th>Commodity</th>
+                <th>HS Code</th>
+                <th>Purity / Grade</th>
+                <th>Export Packaging</th>
+                <th>Origin</th>
+              </tr>
+            </thead>
+            <tbody id="brochureBody"></tbody>
+          </table>
+        </div>
+        <div class="pamphlet-foot">
+          <div><strong>Trade Desk:</strong> <span class="js-email-txt"></span> · <span class="js-phone-txt"></span> · <span class="js-addr"></span></div>
+          <div>Custom private labelling &amp; third-party SGS inspection available on request.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="section gallery-sec" id="gallery">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker" data-i18n="gal_kicker">Gallery</span>
+      <h2 data-i18n="gal_title">From Field to Shipment</h2>
+      <p data-i18n="gal_sub"></p>
+    </div>
+    <div class="gal-filters" id="galFilters"></div>
+    <div class="gallery" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- ===== WHY US ===== -->
+<section class="section" id="why">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker" data-i18n="why_kicker">Why NexoraExim</span>
+      <h2 data-i18n="why_title">Why Global Buyers Choose Us</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></div><h3 data-i18n="w1_t"></h3><p data-i18n="w1_d"></p></div>
+      <div class="why reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5c0-1 1-1.5 2.5-1.5s2.5.6 2.5 1.5S13.5 11 12 11s-2.5.6-2.5 1.5S10.5 14 12 14s2.5-.6 2.5-1.5"/></svg></div><h3 data-i18n="w2_t"></h3><p data-i18n="w2_d"></p></div>
+      <div class="why reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20h20M4 17l2-7h12l2 7M9 10V6h6v4"/></svg></div><h3 data-i18n="w3_t"></h3><p data-i18n="w3_d"></p></div>
+      <div class="why reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg></div><h3 data-i18n="w4_t"></h3><p data-i18n="w4_d"></p></div>
+      <div class="why reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div><h3 data-i18n="w5_t"></h3><p data-i18n="w5_d"></p></div>
+      <div class="why reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><h3 data-i18n="w6_t"></h3><p data-i18n="w6_d"></p></div>
+    </div>
+
+    <h3 class="proc-title reveal" data-i18n="proc_title">How We Work</h3>
+    <div class="process reveal">
+      <div class="step"><span>1</span><p data-i18n="s1"></p></div>
+      <div class="step"><span>2</span><p data-i18n="s2"></p></div>
+      <div class="step"><span>3</span><p data-i18n="s3"></p></div>
+      <div class="step"><span>4</span><p data-i18n="s4"></p></div>
+      <div class="step"><span>5</span><p data-i18n="s5"></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT & RFQ ===== -->
+<section class="section bg-obsidian" id="contact">
+  <div class="container contact">
+    <div class="contact-info reveal">
+      <span class="kicker" data-i18n="contact_kicker">Contact</span>
+      <h2 data-i18n="contact_title">Let's Do Business Together</h2>
+      <p data-i18n="contact_sub"></p>
+      <div class="ci"><span class="ci-ico">✉</span><div><small data-i18n="c_email">Email</small><a class="js-email" href="mailto:info@nexoraexim.com"></a></div></div>
+      <div class="ci"><span class="ci-ico">☎</span><div><small data-i18n="c_phone">Phone / WhatsApp</small><a class="js-phone" href="https://wa.me/919876543210" target="_blank" rel="noopener"></a></div></div>
+      <div class="ci"><span class="ci-ico">⌂</span><div><small data-i18n="c_addr">Address</small><span class="js-addr"></span></div></div>
+    </div>
+    <form class="form reveal" id="enquiryForm">
+      <div class="row">
+        <label><span data-i18n="f_name">Full Name</span><input name="name" required placeholder="e.g. Jean-Luc Martin"></label>
+        <label><span data-i18n="f_company">Company Name</span><input name="company" placeholder="e.g. EuroSpice Trading"></label>
+      </div>
+      <div class="row">
+        <label><span data-i18n="f_country">Country</span><input name="country" required placeholder="e.g. France / China / UAE"></label>
+        <label><span data-i18n="f_email">Email</span><input type="email" name="email" required placeholder="buyer@company.com"></label>
+      </div>
+      <div class="row">
+        <label><span data-i18n="f_phone">Phone / WhatsApp</span><input name="phone" placeholder="+33 / +86 / +971..."></label>
+        <label><span data-i18n="f_qty">Quantity (MT)</span><input name="qty" placeholder="e.g. 20 MT (1 FCL)"></label>
+      </div>
+      <div class="row">
+        <label><span data-i18n="f_product">Product</span><select name="product" id="productSelect"></select></label>
+        <label><span>Preferred Incoterm</span>
+          <select name="incoterm">
+            <option value="CIF">CIF (Destination Port)</option>
+            <option value="FOB">FOB (Mundra / Nhava Sheva)</option>
+            <option value="CFR">CFR (Cost &amp; Freight)</option>
+          </select>
+        </label>
+      </div>
+      <label><span data-i18n="f_msg">Your message</span><textarea name="message" rows="3" placeholder="Packaging preference, destination port, target purity..."></textarea></label>
+      <div class="form-actions">
+        <button class="btn btn-gold" type="submit" data-i18n="f_send">Send Enquiry</button>
+        <button class="btn btn-wa" type="button" id="waSendBtn">WhatsApp RFQ</button>
+        <button class="btn btn-outline" type="button" id="copyRfqBtn">Copy RFQ</button>
+      </div>
+      <p class="form-ok" id="formOk" data-i18n="f_ok"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container foot">
+    <div>
+      <a href="#home" class="logo"><span>Nexora<b>Exim</b></span></a>
+      <p data-i18n="footer_tag"></p>
+    </div>
+    <div class="foot-links">
+      <a href="#about" data-i18n="nav_about">About</a>
+      <a href="#products" data-i18n="nav_products">Products</a>
+      <a href="#pamphlet">Brochure</a>
+      <a href="#gallery" data-i18n="nav_gallery">Gallery</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </div>
+  </div>
+  <div class="container foot-bottom">
+    <span>© <span id="year"></span> NexoraExim. <span data-i18n="footer_rights"></span></span>
+    <button type="button" class="credits-btn" id="creditsBtn">Photo credits</button>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a class="wa-float js-wa" href="https://wa.me/919876543210" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32" width="29" height="29" fill="#fff"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.5.7 4.8 1.9 6.8L3 29l6.8-2.1c1.9 1 4 1.6 6.2 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-2 0-3.9-.6-5.5-1.6l-.4-.2-4 1.2 1.3-3.9-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.4 9.8 10.1 5.1 16 5.1s10.6 4.7 10.6 10.5S21.9 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.1 1.3 3.4c.2.2 2.3 3.6 5.7 5 2.8 1.1 3.4.9 4 .8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<!-- Filmstrip Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery Lightbox">
+  <button type="button" class="lb-close" id="lbClose" aria-label="Close">×</button>
+  <div class="lb-stage">
+    <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+    <img id="lbImg" alt="">
+    <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button>
+  </div>
+  <div class="lb-meta"><span id="lbCap"></span><small id="lbCount"></small></div>
+  <div class="lb-strip" id="lbStrip"></div>
+</div>
+
+<!-- Product Spec Sheet Modal -->
+<div class="modal" id="specModal" role="dialog" aria-modal="true" aria-labelledby="specTitle">
+  <div class="modal-box">
+    <button type="button" class="modal-close" id="specClose" aria-label="Close">×</button>
+    <img class="spec-hero" id="specImg" alt="">
+    <span class="hs-badge" id="specHs"></span>
+    <h3 id="specTitle" style="font-family:var(--serif);font-size:1.65rem;margin:10px 0 8px;color:var(--obsidian)"></h3>
+    <p id="specDesc" style="color:var(--muted);margin:0"></p>
+    <div class="spec-grid">
+      <div class="spec-cell"><small>Purity / Grade</small><strong id="specPurity"></strong></div>
+      <div class="spec-cell"><small>Export Packaging</small><strong id="specPack"></strong></div>
+      <div class="spec-cell"><small>Origin</small><strong id="specOrigin"></strong></div>
+      <div class="spec-cell"><small>Trade Terms</small><strong>FOB / CIF / CFR · SGS Ready</strong></div>
+    </div>
+    <button type="button" class="btn btn-gold btn-block" id="specEnquireBtn">Request Quote for This Product</button>
+  </div>
+</div>
+
+<!-- Photo Credits Modal -->
+<div class="modal" id="creditsModal" role="dialog" aria-modal="true" aria-labelledby="creditsTitle">
+  <div class="modal-box">
+    <button type="button" class="modal-close" id="creditsClose" aria-label="Close">×</button>
+    <h3 id="creditsTitle" style="font-family:var(--serif);font-size:1.6rem;margin:0 0 10px;color:var(--obsidian)">Photo Credits</h3>
+    <p style="color:var(--muted);font-size:0.92rem;margin:0 0 14px">Photos from Wikimedia Commons, used under their respective licenses.</p>
+    <ul>
+<li>Mustard field near Chandigarh – UnpetitproleX – CC BY-SA 4.0</li>
+<li>Seeds of Cumin – Sanjay Acharya – CC BY-SA 4.0</li>
+<li>Whole Cumin Seeds – Misterneedlemouse – CC0</li>
+<li>Mustard Seeds – Damitr – CC BY-SA 3.0</li>
+<li>Black mustard – Gaurav Dhwaj Khadka – CC BY 4.0</li>
+<li>Mustard Oil &amp; Seeds, Kolkata – Biswarup Ganguly – CC BY 3.0</li>
+<li>Mustard Fields – Nitin Das – CC BY-SA 3.0</li>
+<li>Castor beans – USDA ARS – Public domain</li>
+<li>Castor oil – Pete Markham – CC BY-SA 2.0</li>
+<li>Ricinus communis at Bandlaguda – Adityamadhav83 – CC BY-SA 3.0</li>
+<li>Psyllium seed husks – Bastique (Cary Bass) – CC BY-SA 3.0</li>
+<li>Plantago ovata – Stan Shebs – CC BY-SA 3.0</li>
+<li>MAERSK HANOI Container Ship – Petar Milošević – CC BY-SA 4.0</li>
+<li>Spice market, Old Delhi – Jakub Hałun – CC BY-SA 4.0</li>
+</ul>
+    <p style="font-size:0.9rem;margin:14px 0 0">License texts: <a href="https://creativecommons.org/licenses/" target="_blank" rel="noopener" style="color:var(--sage);text-decoration:underline">creativecommons.org/licenses</a></p>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<div id="google_translate_element" style="display:none"></div>
+
+<script src="lang/en.js"></script>
+<script src="lang/hi.js"></script>
+<script src="lang/zh.js"></script>
+<script src="lang/fr.js"></script>
+<script src="lang/es.js"></script>
+<script src="lang/ar.js"></script>
+<script src="lang/de.js"></script>
+<script src="lang/ru.js"></script>
+<script src="lang/ja.js"></script>
+<script src="lang/pt.js"></script>
+<script src="lang/tr.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
